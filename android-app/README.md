@@ -13,7 +13,7 @@ separate from PWA installation.
 
 ## Build a debug APK locally
 
-Requirements: Node.js 22, Java 21, Android SDK Platform 36, and Android SDK
+Requirements: Node.js 24, Java 21, Android SDK Platform 36, and Android SDK
 Build-Tools 36.0.0. Set `ANDROID_HOME` or `ANDROID_SDK_ROOT` to the SDK path.
 Install the SDK packages with
 `sdkmanager "platform-tools" "platforms;android-36" "build-tools;36.0.0"`.
