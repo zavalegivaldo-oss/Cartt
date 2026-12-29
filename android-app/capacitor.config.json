@@ -1,0 +1,9 @@
+{
+  "appId": "app.cartmz.mobile",
+  "appName": "CART-MZ",
+  "webDir": "www",
+  "server": {
+    "url": "https://cart-mz.vercel.app/",
+    "cleartext": false
+  }
+}
